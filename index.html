@@ -1,0 +1,388 @@
+<!DOCTYPE html>
+
+<html lang="ru">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>ООО Сияние — Транспортная компания</title>
+
+    <style>
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    padding: 0;
+    background: #0b1422;
+    color: #f2f2f2;
+    font-family: Arial, sans-serif;
+}
+
+/* Шапка сайта */
+header {
+    background: #101c30;
+    padding: 25px 8%;
+    border-bottom: 1px solid #b99752;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 20px;
+    flex-wrap: wrap;
+}
+
+.logo {
+    color: #d8b56d;
+    font-size: 30px;
+    font-weight: 800;
+    letter-spacing: 1px;
+}
+
+nav ul {
+    display: flex;
+    align-items: center;
+    gap: 55px;
+    list-style: none;
+    margin: 0;
+    padding: 0;
+}
+
+nav a {
+    color: #ffffff;
+    text-decoration: none;
+    margin-right: 35px;
+    font-size: 16px;
+    transition: color 0.2s;
+}
+
+nav a:hover {
+    color: #d8b56d;
+}
+
+/* Кнопка в шапке */
+.header-button {
+    display: inline-block;
+    padding: 12px 22px;
+    background: #d8b56d;
+    color: #101820;
+    text-decoration: none;
+    border-radius: 6px;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+.header-button:hover {
+    background: #f0d18c;
+    transform: translateY(-2px);
+}
+/* Главный экран */
+.hero {
+    width: 100%;
+    max-width: none;
+    margin: 0;
+    padding: 65px 8%;
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    text-align: left;
+background:
+    linear-gradient(rgba(11, 20, 34, 0.65), rgba(11, 20, 34, 0.75)),
+    url("images/truck.jpg") center/cover no-repeat;
+
+min-height: 450px;
+justify-content: center;
+}
+
+.hero h2 {
+    color: #d8b56d;
+    font-size: 38px;
+    line-height: 1.2;
+    max-width: 700px;
+    margin: 0 0 20px 0;
+}
+
+.hero p {
+    color: #d0d7e2;
+    font-size: 18px;
+    line-height: 1.6;
+    max-width: 650px;
+    margin: 0 0 20px 0;
+}
+
+.hero-button {
+    display: inline-block;
+    margin-top: 15px;
+    padding: 14px 28px;
+    background: #d8b56d;
+    color: #101820;
+    text-decoration: none;
+    border-radius: 5px;
+    font-weight: bold;
+}
+
+/* Карточки услуг */
+#services {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 25px;
+}
+
+#services h2 {
+    width: 100%;
+}
+
+.service {
+    flex: 1 1 250px;
+    background: #14233a;
+    border: 1px solid #b99752;
+    border-radius: 12px;
+    padding: 28px;
+    transition: transform 0.3s, background 0.3s;
+}
+
+.service:hover {
+    transform: translateY(-5px);
+    background: #1a2d49;
+}
+
+.service h3 {
+    color: #d8b56d;
+    font-size: 22px;
+    margin-top: 0;
+}
+
+.service p {
+    color: #d0d7e2;
+    line-height: 1.6;
+}
+/* Оформление контактов */
+#contacts {
+    background: #0e1929;
+}
+
+#contacts p {
+    margin: 15px 0;
+    padding: 16px 20px;
+    background: #14233a;
+    border: 1px solid #34445a;
+    border-radius: 8px;
+    max-width: 550px;
+}
+
+#contacts a {
+    color: #d8b56d;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+#contacts a:hover {
+    color: #ffffff;
+}
+/* Остальные разделы */
+section:not(.hero) {
+    padding: 55px 8%;
+    border-top: 1px solid #26364b;
+}
+
+section h2 {
+    color: #d8b56d;
+    font-size: 28px;
+    margin-bottom: 20px;
+}
+
+section p {
+    color: #d0d7e2;
+    font-size: 17px;
+    line-height: 1.7;
+}
+
+footer {
+    background: #101c30;
+    color: #aeb8c7;
+    text-align: center;
+    padding: 25px 8%;
+    border-top: 1px solid #b99752;
+}
+
+@media (max-width: 700px) {
+    header {
+        flex-direction: column;
+        align-items: flex-start;
+    }
+
+    nav ul {
+        flex-wrap: wrap;
+        gap: 15px;
+    }
+
+    .hero h2 {
+        font-size: 30px;
+    }
+}
+/* Улучшенная мобильная версия */
+@media (max-width: 700px) {
+    header {
+        padding: 20px 6%;
+        gap: 18px;
+    }
+
+    nav ul {
+        gap: 15px;
+    }
+
+    .header-button {
+        width: 100%;
+        text-align: center;
+    }
+
+    .hero {
+        padding: 45px 6%;
+    }
+
+    .hero h2 {
+        font-size: 30px;
+    }
+
+    section:not(.hero) {
+        padding: 40px 6%;
+    }
+
+    .service {
+        flex-basis: 100%;
+    }
+
+    #contacts p {
+        max-width: 100%;
+        overflow-wrap: anywhere;
+    }
+}
+</style>
+
+</head>
+
+<body>
+
+<header>
+
+    <div class="logo">ООО СИЯНИЕ</div>
+
+    <nav>
+
+        <a href="#about">О компании</a>
+
+        <a href="#services">Услуги</a>
+
+        <a href="#contacts">Контакты</a>
+
+    </nav>
+    <a href="#contacts" class="header-button">Оставить заявку</a>
+
+</header>
+
+<div class="hero">
+    <div class="hero-content">
+        <p class="hero-label">ТРАНСПОРТНАЯ КОМПАНИЯ</p>
+
+        <h2>Надёжные грузоперевозки для вашего бизнеса</h2>
+
+        <p>
+            ООО «Сияние» — транспортная компания,
+            осуществляющая автомобильные грузоперевозки.
+            Мы стремимся обеспечить надёжную и качественную
+            доставку грузов для наших клиентов.
+        </p>
+
+        <a href="#contacts" class="hero-button">
+            Связаться с нами
+        </a>
+    </div>
+</div>
+<section id="about">
+    <h2>О компании</h2>
+
+    <p>
+       <p>
+    ООО «Сияние» — транспортная компания,
+    более 10 лет работающая в сфере автомобильных
+    грузоперевозок.
+
+    Мы осуществляем перевозку различных видов грузов
+    по России и странам СНГ.
+
+    Наша цель — обеспечивать надёжную и качественную
+    доставку грузов, соблюдая договорённости с каждым клиентом.
+</p>
+    </p>
+
+    <p>
+        Мы стремимся обеспечивать надёжную
+        и качественную доставку грузов
+        для наших клиентов.
+    </p>
+</section>
+<section id="services">
+
+    <h2>Наши услуги</h2>
+
+    <div class="services">
+
+        <div class="service">
+
+            <h3>Грузоперевозки</h3>
+
+            <p>Автомобильные грузоперевозки различных видов грузов по России.</p>
+
+        </div>
+
+        <div class="service">
+
+            <h3>Междугородние перевозки</h3>
+
+           
+    <p>
+        Осуществляем перевозку различных видов грузов
+        между городами по всей территории России.
+    </p>
+    </div>
+
+        </div>
+
+        <div class="service">
+
+            <h3>Транспортные решения</h3>
+
+            <p>Организация перевозок для бизнеса.</p>
+
+        </div>
+
+    </div>
+
+</section>
+
+<section id="contacts">
+
+    <h2>Контакты</h2>
+
+    <p>ООО «Сияние»</p>
+
+    <p>Свяжитесь с нами для обсуждения перевозки.</p>
+    <p>Телефон: <a href="tel:+79507170930">+7 (950) 717-09-30</a></p>
+    <p>Почта: <a href="mailto:siyanie.trans@yandex.ru">siyanie.trans@yandex.ru</a></p>
+
+</section>
+
+<footer>
+    <h3>ООО «Сияние»</h3>
+    <p>Автомобильные грузоперевозки различных видов грузов.</p>
+    <p>Телефон: <a href="tel:+79507170930">+7 (950) 717-09-30</a></p>
+    <p>Почта: <a href="mailto:siyanie.trans@yandex.ru">siyanie.trans@yandex.ru</a></p>
+    <p>© 2026 ООО «Сияние». Все права защищены.</p>
+</footer>
+
+</body>
+
+</html>
